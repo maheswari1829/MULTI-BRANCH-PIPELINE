@@ -1,0 +1,23 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building QA Branch'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running QA Tests'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deploying QA Branch'
+            }
+        }
+    }
+}
