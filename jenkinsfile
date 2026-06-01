@@ -1,6 +1,3 @@
-git checkout -b dev
-
-cat > Jenkinsfile << EOF
 pipeline {
     agent any
 
