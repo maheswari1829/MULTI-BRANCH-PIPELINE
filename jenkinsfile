@@ -1,20 +1,26 @@
+git checkout -b dev
+
+cat > Jenkinsfile << EOF
 pipeline {
-   agent any 
-   stages {
-       stage ('build') {
-           steps {
-               echo 'building master Branch'
-           }
-       }
-       stage ('test') {
-           steps {
-               echo 'testing master Branch'
-           }
-       }
-       stage ('deploy') {
-           steps {
-               echo 'Deploying master Branch in production'
-           }
-       }
-   }
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building Dev Branch'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Testing Dev Branch'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deploying Dev Branch to Development'
+            }
+        }
+    }
 }
